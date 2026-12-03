@@ -1147,16 +1147,21 @@
                 <!-- Charts Grid: Panel A & Panel B -->
                 <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 mt-6">
                     <!-- Panel A -->
-                    <div class="bg-slate-950/70 rounded-2xl p-4 sm:p-5 border border-slate-800/90">
-                        <div class="flex items-center justify-between mb-3">
-                            <h4 class="font-display font-bold text-sm sm:text-base text-slate-100">
-                                A. Year-over-Year (YoY) Growth Rates Over Time
-                            </h4>
-                            <span class="text-[11px] font-mono text-slate-400">Jan 2023 – Jul 2026</span>
+                    <div class="bg-slate-950/70 rounded-2xl p-4 sm:p-5 border border-slate-800/90 flex flex-col justify-between">
+                        <div>
+                            <div class="flex items-center justify-between mb-3">
+                                <h4 class="font-display font-bold text-sm sm:text-base text-slate-100">
+                                    A. Year-over-Year (YoY) Growth Rates Over Time
+                                </h4>
+                                <span class="text-[11px] font-mono text-slate-400">Jan 2023 – Jul 2026</span>
+                            </div>
+                            <div class="relative h-72 sm:h-80 w-full">
+                                <canvas id="rq1PanelAChart"></canvas>
+                            </div>
                         </div>
-                        <div class="relative h-72 sm:h-80 w-full">
-                            <canvas id="rq1PanelAChart"></canvas>
-                        </div>
+                        <p class="mt-3 pt-3 border-t border-slate-800/80 text-xs text-slate-300 leading-relaxed">
+                            Over <span class="font-mono text-slate-200">41</span> monthly observations, Peso YoY depreciation (<span class="font-mono">-3.7%</span> to <span class="font-mono">+10.4%</span>) exhibits sharper swings than National CPI YoY inflation (<span class="font-mono">0.5%</span> to <span class="font-mono">8.5%</span>). Both series trend downward from early 2023 through mid-2025 before surging together in 2026, illustrating shared macro trajectory alongside short-term pass-through lags.
+                        </p>
                     </div>
                 
 
