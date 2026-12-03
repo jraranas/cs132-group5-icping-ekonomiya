@@ -1160,22 +1160,18 @@
                     </div>
 
                     <!-- Panel B -->
-                    <div class="bg-slate-950/70 rounded-2xl p-4 sm:p-5 border border-slate-800/90 flex flex-col justify-between">
-                        <div>
-                            <div class="flex items-center justify-between mb-3">
-                                <h4 class="font-display font-bold text-sm sm:text-base text-slate-100">
-                                    B. Correlation: YoY Depreciation vs. YoY Inflation
-                                </h4>
-                                <span class="text-[11px] font-mono text-pink-400">n = 41 mos • OLS 95% CI</span>
-                            </div>
-                            <div class="relative h-72 sm:h-80 w-full">
-                                <canvas id="rq1PanelBChart"></canvas>
-                            </div>
+                    <div class="bg-slate-950/70 rounded-2xl p-4 sm:p-5 border border-slate-800/90">
+                        <div class="flex items-center justify-between mb-3">
+                            <h4 class="font-display font-bold text-sm sm:text-base text-slate-100">
+                                B. Correlation: YoY Depreciation vs. YoY Inflation
+                            </h4>
+                            <span class="text-[11px] font-mono text-pink-400">n = 41 mos • OLS 95% CI</span>
                         </div>
-                        <p class="mt-3 pt-3 border-t border-slate-800/80 text-xs text-slate-300 leading-relaxed">
-                            Each point represents one month (<span class="font-mono text-slate-200">n = 41</span>, Jan 2023 – Jul 2026). The upward OLS trendline (<span class="font-mono text-pink-300">r = 0.6037</span>) shows that months with steeper peso YoY depreciation generally experience higher YoY CPI inflation, with extreme depreciation (<span class="font-mono">&gt;6%</span>) clustering toward the upper-right (<span class="font-mono">~4.5%–8.5%</span> inflation). Because Shapiro-Wilk indicated non-normality (<span class="font-mono text-amber-300">p = 0.0315</span>), Spearman rank (<span class="font-mono text-pink-300">ρ = 0.5718</span>) serves as the primary metric—confirming a robust positive monotonic trend that holds even without the <span class="font-mono">10.5%</span> depreciation outlier.
-                        </p>
+                        <div class="relative h-72 sm:h-80 w-full">
+                            <canvas id="rq1PanelBChart"></canvas>
+                        </div>
                     </div>
+                </div>
 
                 <!-- RQ1 Statistical Proof & Summary Grid -->
                 <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 mt-6 pt-6 border-t border-slate-800/80">
@@ -1200,7 +1196,7 @@
                     <div class="lg:col-span-5 p-4 rounded-xl bg-pink-500/10 border border-pink-500/25 flex flex-col justify-center">
                         <div class="text-xs font-mono uppercase tracking-wider text-pink-300 font-bold mb-1">Statistical Interpretation & Summary</div>
                         <p class="text-xs sm:text-sm text-slate-200 leading-relaxed">
-                            At <span class="font-mono">α = 0.05</span>, <span class="font-mono">p = 9.42 × 10⁻⁵ &lt; 0.05</span>, so we <strong class="text-white">reject H₀</strong>. There is a statistically significant, moderate-to-strong positive association (<span class="font-mono">ρ = 0.5718</span>) between peso depreciation and headline CPI inflation. While currency depreciation explains roughly <strong class="text-white">36.5%</strong> of the linear variance in inflation (<span class="font-mono">r² = 0.3645</span>) via higher import costs, inflation remains positive even during periods of peso appreciation, reflecting downward price stickiness and domestic supply pressures.
+                            At <span class="font-mono">α = 0.05</span>, <span class="font-mono">p = 9.42 × 10⁻⁵ &lt; 0.05</span>, so we <strong class="text-white">reject H₀</strong>. There is a statistically significant, moderate-to-strong positive monotonic relationship between annual peso depreciation and headline consumer price inflation, underscoring the Philippines' vulnerability to imported inflation across supply chains.
                         </p>
                     </div>
                 </div>
@@ -1777,7 +1773,7 @@
                         },
                         {
                             type: 'line',
-                            label: 'OLS Trendline (r = 0.604)',
+                            label: 'OLS Trendline (ρ = 0.572, r = 0.604)',
                             data: [{x: -4, y: 1.25}, {x: 10.5, y: 6.95}],
                             borderColor: '#ec4899',
                             borderWidth: 2.5,
