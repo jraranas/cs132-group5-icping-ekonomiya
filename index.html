@@ -1,3 +1,4 @@
+```html
 <!DOCTYPE html>
 <html lang="en" class="scroll-smooth dark">
 <head>
@@ -181,7 +182,6 @@
                         <span class="font-mono font-bold text-lg text-amber-400 group-hover:scale-110 transition-transform">₱</span>
                     </div>
                 </div>
-                <!-- FIX: Wrapped in flex row with whitespace-nowrap -->
                 <div class="flex items-center gap-2 whitespace-nowrap">
                     <span class="font-display font-extrabold tracking-tight text-white text-sm sm:text-base">CS 132</span>
                     <span class="text-[11px] font-mono uppercase px-2.5 py-1 rounded-full bg-amber-500/15 text-amber-300 border border-amber-500/30 font-semibold text-center inline-flex items-center gap-1 whitespace-nowrap">
@@ -268,7 +268,7 @@
                     <i class="fa-solid fa-table text-emerald-400"></i>
                     <span>Access Dataset (Google Sheets)</span>
                     <i class="fa-solid fa-arrow-up-right-from-square text-xs opacity-80"></i>
-                </a><div class="portfolio-card rounded-2xl p-6">
+                </a>
                 <a href="#questions" class="inline-flex items-center gap-2 px-5 py-3.5 rounded-xl bg-slate-900 hover:bg-slate-800 text-slate-200 border border-slate-700/80 font-medium text-sm transition-all">
                     <i class="fa-solid fa-flask text-amber-400"></i>
                     <span>View Hypotheses & Tests</span>
@@ -338,6 +338,43 @@
                 <p class="text-slate-400 text-sm sm:text-base leading-relaxed">
                     As an import-dependent archipelago, the Philippines relies heavily on foreign-denominated fuel, fertilizers, wheat, feed inputs, and food commodities. Understanding how <span class="font-mono text-slate-200">PHP/USD</span> exchange rate shocks propagate across 18 administrative regions and 13 food subcategories is vital for timely monetary and agricultural policy intervention.
                 </p>
+
+                <!-- Inline Rappler News References -->
+                <div class="mt-6 grid grid-cols-1 sm:grid-cols-2 gap-3.5">
+                    <a href="https://www.rappler.com/business/philippine-peso-dollar-exchange-rate-record-low-october-27-2026/" target="_blank" rel="noopener noreferrer" class="portfolio-card rounded-2xl p-4 flex flex-col justify-between group border border-slate-800 hover:border-rose-500/45 transition-all">
+                        <div>
+                            <div class="flex items-center justify-between gap-2 mb-2">
+                                <span class="inline-flex items-center gap-1.5 px-2 py-0.5 rounded bg-rose-500/15 text-rose-300 border border-rose-500/30 text-[10px] font-mono font-semibold uppercase tracking-wide">
+                                    Rappler Business • Oct 27, 2026
+                                </span>
+                                <i class="fa-solid fa-arrow-up-right-from-square text-xs text-slate-500 group-hover:text-amber-400 transition-colors shrink-0"></i>
+                            </div>
+                            <h3 class="font-display font-bold text-sm text-white group-hover:text-amber-300 transition-colors leading-snug">
+                                Philippine peso sinks to new record low against US dollar
+                            </h3>
+                        </div>
+                        <p class="mt-2 text-xs text-slate-400 leading-relaxed">
+                            Currency slide underscores import cost pressures across domestic markets.
+                        </p>
+                    </a>
+
+                    <a href="https://www.rappler.com/business/inflation-rate-philippines-october-2022/" target="_blank" rel="noopener noreferrer" class="portfolio-card rounded-2xl p-4 flex flex-col justify-between group border border-slate-800 hover:border-amber-500/45 transition-all">
+                        <div>
+                            <div class="flex items-center justify-between gap-2 mb-2">
+                                <span class="inline-flex items-center gap-1.5 px-2 py-0.5 rounded bg-amber-500/15 text-amber-300 border border-amber-500/30 text-[10px] font-mono font-semibold uppercase tracking-wide">
+                                    Rappler Business • Oct 2022
+                                </span>
+                                <i class="fa-solid fa-arrow-up-right-from-square text-xs text-slate-500 group-hover:text-amber-400 transition-colors shrink-0"></i>
+                            </div>
+                            <h3 class="font-display font-bold text-sm text-white group-hover:text-amber-300 transition-colors leading-snug">
+                                Philippine inflation rate accelerates in October 2022
+                            </h3>
+                        </div>
+                        <p class="mt-2 text-xs text-slate-400 leading-relaxed">
+                            Rising food and transport costs mirror currency depreciation waves.
+                        </p>
+                    </a>
+                </div>
             </div>
 
             <!-- Right Column: Problem & Solution Stacked Cards -->
@@ -355,7 +392,6 @@
                     <div class="space-y-3 text-sm text-slate-300 leading-relaxed">
                         <p>The peso is not stable against the US dollar. In our dataset, the monthly average rate moved from about ₱51.2 per USD in January 2022 to about ₱61.4 per USD in May 2026. A weaker peso makes imported goods and imported inputs, such as fuel, fertilizer, and feed, more expensive, and that cost can pass through to consumer prices.</p>
                         <p>That pass-through may not be even. The Philippines is an archipelago, and goods reach different regions through different inter-island supply chains. Two regions facing the same exchange-rate shock could therefore see different price increases. National inflation figures hide this difference.</p>
-                        
                     </div>
                 </div>
 
@@ -366,15 +402,13 @@
                         </div>
                         <h3 class="font-display font-bold text-lg text-white">What we propose</h3>
                     </div>
-                    <p class="text-sm text-slate-300 leading-relaxed">
+                    <div class="space-y-3 text-sm text-slate-300 leading-relaxed">
                         <p>This project investigates how national exchange-rate volatility translates into unequal price burdens across the 18 administrative regions. It connects to SDG 8 because currency shocks and inflation affect macroeconomic stability and how evenly economic development reaches different parts of the country.</p>
-                        <p>We build a regional panel dataset that joins monthly PHP/USD exchange rates from the Bangko Sentral ng Pilipinas (BSP) with monthly regional Consumer Price Index (CPI) data from the Philippine Statistics Authority (PSA). We then compare how CPI responds to peso depreciation overall, across regions, and within food categories.
-                    </p>
+                        <p>We build a regional panel dataset that joins monthly PHP/USD exchange rates from the Bangko Sentral ng Pilipinas (BSP) with monthly regional Consumer Price Index (CPI) data from the Philippine Statistics Authority (PSA). We then compare how CPI responds to peso depreciation overall, across regions, and within food categories.</p>
+                    </div>
                 </div>
             </div>
         </div>
-        
-
     </section>
 
     <!-- ================= 3. BACKGROUND SECTION (#background) ================= -->
@@ -752,7 +786,7 @@
                             <i class="fa-solid fa-arrow-up-right-from-square text-xs"></i>
                         </a>
 
-<button onclick="copyDatasetLink(this)" type="button" class="w-full inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl bg-slate-900 hover:bg-slate-800 text-slate-300 border border-slate-700/80 text-xs font-mono transition-all">
+                        <button onclick="copyDatasetLink(this)" type="button" class="w-full inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl bg-slate-900 hover:bg-slate-800 text-slate-300 border border-slate-700/80 text-xs font-mono transition-all">
                             <i class="fa-regular fa-copy"></i>
                             <span>Copy Spreadsheet Link</span>
                         </button>
@@ -761,7 +795,7 @@
             </div>
         </div>
 
-        <!-- ==================== NEW: DATASET METADATA, STATS & SAMPLE ROWS ==================== -->
+        <!-- ==================== DATASET METADATA, STATS & SAMPLE ROWS ==================== -->
         <div class="mt-8 space-y-6">
 
             <!-- 1. Sources Table + Collection Process -->
@@ -1043,7 +1077,7 @@
                         </div>
                     </div>
 
-<div class="mt-4 pt-3 border-t border-slate-800/80 flex items-center justify-between text-xs text-slate-400">
+                    <div class="mt-4 pt-3 border-t border-slate-800/80 flex items-center justify-between text-xs text-slate-400">
                         <span>Showing 4 of 14,112 panel observations</span>
                         <a href="https://docs.google.com/spreadsheets/d/1i99Bemko9PFc5m37haZ770oq_fM5gHvKhL9qPdGplds/edit?gid=1086687753#gid=1086687753" target="_blank" rel="noopener noreferrer" class="text-emerald-400 hover:text-emerald-300 font-mono inline-flex items-center gap-1">
                             <span>View full table</span>
@@ -1053,7 +1087,7 @@
                 </div>
             </div>
 
-            <!-- ==================== NEW: LIMITATIONS OF THE DATASET ==================== -->
+            <!-- ==================== LIMITATIONS OF THE DATASET ==================== -->
             <div class="portfolio-card rounded-3xl p-6 sm:p-8 border border-rose-500/30 bg-gradient-to-br from-slate-900/95 via-slate-900/90 to-rose-950/20">
                 <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 mb-6 pb-4 border-b border-slate-800">
                     <div>
@@ -1082,7 +1116,7 @@
                         <div class="p-6 rounded-2xl bg-slate-950/90 border border-rose-500/30 text-center flex flex-col justify-between">
                             <div class="text-xs font-mono text-rose-400 uppercase tracking-wider mb-2">Currently Usable Data</div>
                             <div class="text-4xl sm:text-5xl font-display font-extrabold text-emerald-400 my-3">13,356</div>
-                            <div class="text-xs font-mono text-rose-300">756 Unreleased data from BSP (June–August 2026)[cite: 8]</div>
+                            <div class="text-xs font-mono text-rose-300">756 Unreleased data from BSP (June–August 2026)</div>
                         </div>
                     </div>
 
@@ -1090,7 +1124,7 @@
                     <div class="lg:col-span-4 p-5 rounded-2xl bg-rose-500/10 border border-rose-500/25 flex flex-col justify-center space-y-2">
                         <div class="text-xs font-mono uppercase tracking-wider text-rose-300 font-bold">Imputation Policy</div>
                         <p class="text-xs sm:text-sm text-slate-200 leading-relaxed">
-                            *Unreleased BSP values are retained as <strong class="text-rose-300 font-mono">NA</strong> and are <strong class="text-white">not estimated or imputed</strong>[cite: 8] to preserve absolute empirical integrity across all statistical tests.
+                            *Unreleased BSP values are retained as <strong class="text-rose-300 font-mono">NA</strong> and are <strong class="text-white">not estimated or imputed</strong> to preserve absolute empirical integrity across all statistical tests.
                         </p>
                     </div>
                 </div>
@@ -2513,3 +2547,4 @@
     </script>
 </body>
 </html>
+```
