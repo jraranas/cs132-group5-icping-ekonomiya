@@ -61,7 +61,7 @@
             background-size: 40px 40px;
         }
 
-        /* Editorial Highlighted Text Spans (Reference Site Signature Style) */
+        /* Editorial Highlighted Text Spans */
         .highlight-gold {
             background: linear-gradient(120deg, rgba(245, 158, 11, 0.22) 0%, rgba(245, 158, 11, 0.08) 100%);
             color: #fbbf24;
@@ -175,7 +175,7 @@
     <!-- ================= STICKY HEADER & NAVIGATION ================= -->
     <header id="header" class="fixed top-0 left-0 right-0 z-50 bg-slate-950/85 backdrop-blur-md border-b border-slate-800/80 transition-all duration-300">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
-            <!-- Brand / Group Logo -->
+            <!-- Brand / Group Logo (Clean CS 132 + Group 5 Badge) -->
             <a href="#home" class="flex items-center gap-3 group">
                 <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-amber-500 via-rose-500 to-indigo-600 p-[1.5px] shadow-lg shadow-amber-500/10">
                     <div class="w-full h-full bg-slate-950 rounded-[10px] flex items-center justify-center">
@@ -190,7 +190,7 @@
                 </div>
             </a>
 
-            <!-- Desktop Navigation Links -->
+            <!-- Desktop Navigation Links (Center Aligned) -->
             <nav class="hidden lg:flex items-center justify-center gap-5 text-sm text-slate-300">
                 <a href="#home" class="nav-link text-center justify-center items-center hover:text-amber-400 transition-colors px-2 py-1">Home</a>
                 <a href="#overview" class="nav-link text-center justify-center items-center hover:text-amber-400 transition-colors px-2 py-1">Overview</a>
@@ -211,13 +211,13 @@
                     <span>CPI Simulator</span>
                 </a>
                 <!-- Mobile Menu Toggle -->
-                <button id="mobileMenuBtn" class="lg:hidden p-2.5 rounded-lg bg-slate-900 border border-slate-800 text-slate-300 hover:text-white inline-flex items-center justify-center">
+                <button id="mobileMenuBtn" aria-label="Toggle Menu" class="lg:hidden p-2.5 rounded-lg bg-slate-900 border border-slate-800 text-slate-300 hover:text-white inline-flex items-center justify-center">
                     <i class="fa-solid fa-bars text-lg"></i>
                 </button>
             </div>
         </div>
 
-        <!-- Mobile Navigation Drawer -->
+        <!-- Mobile Navigation Drawer (Center Aligned) -->
         <div id="mobileMenu" class="hidden lg:hidden bg-slate-950/95 border-b border-slate-800 px-4 pt-2 pb-5 space-y-2 text-sm text-center">
             <a href="#home" class="mobile-link flex items-center justify-center text-center px-3 py-2 rounded-lg hover:bg-slate-900 text-slate-200">Home</a>
             <a href="#overview" class="mobile-link flex items-center justify-center text-center px-3 py-2 rounded-lg hover:bg-slate-900 text-slate-200">Overview</a>
@@ -241,7 +241,7 @@
                 <span>CS 132 DATA SCIENCE PORTFOLIO • GROUP 5</span>
             </div>
 
-            <!-- Hero Statement Headline (Inspired by reference site's span styling) -->
+            <!-- Hero Statement Headline -->
             <h1 class="font-display text-3xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight text-white leading-[1.15]">
                 When the Peso <span class="highlight-rose">Weakens</span>, How Quickly Do <span class="highlight-gold">Prices</span> Follow?
             </h1>
@@ -325,7 +325,7 @@
         <div class="text-xs font-mono uppercase tracking-widest text-amber-400 mb-3">Overview</div>
         
         <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
-            <!-- Left Column: Big Editorial Statement (like reference site) -->
+            <!-- Left Column: Editorial Statement, Context Paragraph & Inline News References -->
             <div class="lg:col-span-7">
                 <h2 class="font-display text-2xl sm:text-3xl lg:text-4xl font-bold text-white leading-snug">
                     While exchange rate fluctuations happen in global currency markets, <span class="highlight-gold">their ripple effects hit domestic grocery shelves</span> — systematically driving up national headline inflation and creating <span class="highlight-rose">sticky food price hikes</span> that refuse to come down even when the peso recovers.
@@ -336,25 +336,25 @@
                     <span></span>
                 </div>
                 <p class="text-slate-400 text-sm sm:text-base leading-relaxed">
-                    As an import-dependent archipelago, the Philippines relies heavily on foreign-denominated fuel, fertilizers, wheat, feed inputs, and food commodities. Understanding how <span class="font-mono text-slate-200">PHP/USD</span> exchange rate shocks propagate across 18 administrative regions and 13 food subcategories is vital for timely monetary and agricultural policy intervention.
+                    Because the Philippines relies heavily on foreign-denominated fuel, fertilizers, wheat, animal feeds, and agricultural commodities—while domestic agriculture and manufacturing remain vulnerable to import dependence—currency depreciation quickly raises landing costs and pressures Filipino households with higher prices for basic needs. Understanding how <span class="font-mono text-slate-200">PHP/USD</span> exchange rate shocks propagate across 18 administrative regions and 13 food subcategories is vital for timely monetary and agricultural policy intervention.
                 </p>
 
-                <!-- Inline Rappler News References -->
+                <!-- Inline IBON Foundation & Rappler News References -->
                 <div class="mt-6 grid grid-cols-1 sm:grid-cols-2 gap-3.5">
-                    <a href="https://www.rappler.com/business/philippine-peso-dollar-exchange-rate-record-low-october-27-2026/" target="_blank" rel="noopener noreferrer" class="portfolio-card rounded-2xl p-4 flex flex-col justify-between group border border-slate-800 hover:border-rose-500/45 transition-all">
+                    <a href="https://www.ibon.org/en/ph-peso-catch-me-im-falling/" target="_blank" rel="noopener noreferrer" class="portfolio-card rounded-2xl p-4 flex flex-col justify-between group border border-slate-800 hover:border-rose-500/45 transition-all">
                         <div>
                             <div class="flex items-center justify-between gap-2 mb-2">
                                 <span class="inline-flex items-center gap-1.5 px-2 py-0.5 rounded bg-rose-500/15 text-rose-300 border border-rose-500/30 text-[10px] font-mono font-semibold uppercase tracking-wide">
-                                    Rappler Business • Oct 27, 2026
+                                    IBON Foundation • Oct 6, 2022
                                 </span>
                                 <i class="fa-solid fa-arrow-up-right-from-square text-xs text-slate-500 group-hover:text-amber-400 transition-colors shrink-0"></i>
                             </div>
                             <h3 class="font-display font-bold text-sm text-white group-hover:text-amber-300 transition-colors leading-snug">
-                                Philippine peso sinks to new record low against US dollar
+                                PH Peso: Catch Me I'm Falling
                             </h3>
                         </div>
                         <p class="mt-2 text-xs text-slate-400 leading-relaxed">
-                            Currency slide underscores import cost pressures across domestic markets.
+                            Structural import dependence in agriculture and manufacturing drives domestic inflation as the peso weakens.
                         </p>
                     </a>
 
@@ -371,13 +371,13 @@
                             </h3>
                         </div>
                         <p class="mt-2 text-xs text-slate-400 leading-relaxed">
-                            Rising food and transport costs mirror currency depreciation waves.
+                            Surging food and consumer prices mirror currency depreciation waves across domestic markets.
                         </p>
                     </a>
                 </div>
             </div>
 
-            <!-- Right Column: Problem & Solution Stacked Cards -->
+            <!-- Right Column: Problem & What We Propose Stacked Cards -->
             <div class="lg:col-span-5 space-y-5">
                 <div class="portfolio-card rounded-2xl p-6 border-l-4 border-l-rose-500">
                     <div class="flex items-center justify-between mb-3">
@@ -424,11 +424,11 @@
                 <span></span>
             </div>
             <p class="text-slate-300 text-base leading-relaxed">
-                Between 2022 and 2026, the Philippine economy navigated turbulent global monetary tightening, energy cost volatility, and recurring currency depreciation waves pushing the <span class="font-mono text-amber-300">USD/PHP</span> exchange rate from ₱51.30 to over ₱61.00. We examine this macroeconomic phenomenon through three interconnected analytical lenses:
+                Between 2022 and 2026, the Philippine economy navigated turbulent global monetary tightening, energy cost volatility, and recurring currency depreciation waves pushing the <span class="font-mono text-amber-300">USD/PHP</span> exchange rate from ₱51.24 to over ₱61.44. We examine this macroeconomic phenomenon through three interconnected analytical lenses:
             </p>
         </div>
 
-        <!-- 3 Reference/Dimension Cards (Inspired by the reference cards in CS132 portfolio) -->
+        <!-- 3 Reference/Dimension Cards -->
         <div class="mt-10 grid grid-cols-1 md:grid-cols-3 gap-6">
             <div class="portfolio-card rounded-2xl p-6 flex flex-col justify-between">
                 <div>
@@ -604,7 +604,7 @@
     <!-- ================= 5. DATA COLLECTION & METHODS (#methods) ================= -->
     <section id="methods" class="py-20 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto border-t border-slate-800/80">
         <div class="grid grid-cols-1 lg:grid-cols-12 gap-10">
-            <!-- Left Column: Scope Keywords & Tools (Inspired by reference site's Key Words & Tools blocks) -->
+            <!-- Left Column: Scope Keywords & Tools -->
             <div class="lg:col-span-5 space-y-8">
                 <div>
                     <div class="text-xs font-mono uppercase tracking-widest text-amber-400 mb-2">Data Collection</div>
@@ -627,7 +627,7 @@
                     </div>
                 </div>
 
-                <!-- Tools Used Card (Matching reference site's Tools section) -->
+                <!-- Tools Used Card -->
                 <div class="portfolio-card rounded-2xl p-6">
                     <div class="text-xs font-mono uppercase tracking-widest text-slate-400 mb-4">Tools & Scientific Stack</div>
                     <div class="grid grid-cols-3 sm:grid-cols-3 gap-3">
@@ -659,7 +659,7 @@
                 </div>
             </div>
 
-            <!-- Right Column: Numbered Methodology Cards (01, 02, 03 like reference site) -->
+            <!-- Right Column: Numbered Methodology Cards (01, 02, 03) -->
             <div class="lg:col-span-7 space-y-5">
                 <!-- 01 -->
                 <div class="portfolio-card rounded-2xl p-6">
@@ -725,7 +725,7 @@
                             </p>
                             <div class="math-block p-3.5 rounded-xl text-xs sm:text-sm text-indigo-200 space-y-1.5 overflow-x-auto">
                                 <div>H = [ 12 / (N(N + 1)) ] × ∑ (R<sub>j</sub>² / n<sub>j</sub>) − 3(N + 1)</div>
-                                <div>Predicted Food CPI = 36.1964 + 2.9340 × Exchange Rate &nbsp;(R² = 0.6830)</div>
+                                <div>Predicted Food CPI = −36.1964 + 2.9340 × Exchange Rate &nbsp;(R² = 0.6830)</div>
                             </div>
                         </div>
                     </div>
@@ -1143,7 +1143,7 @@
                 </h2>
             </div>
 
-            <!-- View Mode Toggle (All Stacked vs. Focused Tab) -->
+            <!-- View Mode Toggle (Center Aligned Tabs) -->
             <div class="grid grid-cols-2 sm:inline-flex items-center justify-center p-1.5 rounded-xl bg-slate-900 border border-slate-800 gap-1 self-start">
                 <button onclick="filterEDASection('all')" id="tabBtn-all" class="eda-tab-btn inline-flex items-center justify-center text-center px-4 py-2 rounded-lg text-xs font-mono font-semibold bg-amber-500 text-slate-950 transition-all">
                     Show All (1–3)
@@ -1197,7 +1197,6 @@
                             Over <span class="font-mono text-slate-200">41</span> monthly observations, Peso YoY depreciation (<span class="font-mono">-3.7%</span> to <span class="font-mono">+10.4%</span>) exhibits sharper swings than National CPI YoY inflation (<span class="font-mono">0.5%</span> to <span class="font-mono">8.5%</span>). Both series trend downward from early 2023 through mid-2025 before surging together in 2026, illustrating shared macro trajectory alongside short-term pass-through lags.
                         </p>
                     </div>
-                
 
                     <!-- Panel B -->
                     <div class="bg-slate-950/70 rounded-2xl p-4 sm:p-5 border border-slate-800/90 flex flex-col justify-between">
@@ -1285,7 +1284,7 @@
                             </div>
                         </div>
 
-                        <!-- Exact Mean / Median Callout Badges from PDF -->
+                        <!-- Exact Mean / Median Callout Badges -->
                         <div class="grid grid-cols-3 gap-2.5 mt-4 pt-4 border-t border-slate-800/80 text-center">
                             <div class="p-2.5 rounded-xl bg-blue-500/10 border border-blue-500/30">
                                 <div class="text-xs font-bold text-blue-300">Luzon (N=240)</div>
@@ -1367,7 +1366,7 @@
                     </div>
                 </div>
 
-                <!-- 2x2 Quad Chart Grid (Panels A, B, C, D from Page 5 of PDF) -->
+                <!-- 2x2 Quad Chart Grid (Panels A, B, C, D) -->
                 <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 mt-6">
                     <!-- Panel A: Co-Movement -->
                     <div class="bg-slate-950/70 rounded-2xl p-4 sm:p-5 border border-slate-800/90">
@@ -1434,7 +1433,7 @@
                                 Simulate National Composite Food CPI at Any PHP/USD Exchange Rate
                             </h4>
                             <p class="text-xs sm:text-sm text-slate-300 mb-4">
-                                Drag the slider to test how a change in the <span class="font-mono text-amber-300">USD/PHP</span> exchange rate predicts the National Food CPI (<span class="font-mono">2018=100</span>) using our fitted OLS equation: <span class="font-mono text-teal-300">Predicted Food CPI = 36.1964 + 2.9340 × FX</span>.
+                                Drag the slider to test how a change in the <span class="font-mono text-amber-300">USD/PHP</span> exchange rate predicts the National Food CPI (<span class="font-mono">2018=100</span>) using our fitted OLS equation: <span class="font-mono text-teal-300">Predicted Food CPI = −36.1964 + 2.9340 × FX</span>.
                             </p>
 
                             <div class="space-y-2">
@@ -1450,7 +1449,7 @@
                         <div class="lg:col-span-5 grid grid-cols-2 gap-4">
                             <div class="p-4 rounded-xl bg-slate-950/90 border border-slate-800 text-center">
                                 <div class="text-xs font-mono text-slate-400">Predicted Food CPI</div>
-                                <div id="simPredictedCPI" class="text-2xl sm:text-3xl font-mono font-extrabold text-teal-400 mt-1">135.43</div>
+                                <div id="simPredictedCPI" class="text-2xl sm:text-3xl font-mono font-extrabold text-teal-400 mt-1">135.44</div>
                                 <div class="text-[11px] font-mono text-slate-400 mt-1">Index (Base 2018 = 100)</div>
                             </div>
                             <div class="p-4 rounded-xl bg-slate-950/90 border border-slate-800 text-center">
@@ -1517,7 +1516,7 @@
                 </p>
             </div>
 
-            <!-- Interactive Series Filter Pills -->
+            <!-- Interactive Series Filter Pills (Center Aligned) -->
             <div class="flex flex-wrap items-center justify-center gap-3 mb-4 pb-4 border-b border-slate-800/80">
                 <div class="flex flex-wrap items-center justify-center gap-2">
                     <button onclick="toggleNutshellSeries(0, this)" class="nutshell-pill inline-flex items-center justify-center text-center px-3.5 py-2 rounded-lg text-xs font-mono font-semibold bg-blue-500/15 text-blue-400 border border-blue-500/40 hover:bg-blue-500/25 transition-all gap-2">
@@ -1559,7 +1558,7 @@
                 </div>
             </div>
 
-            <!-- Nutshell Narrative Caption (Verbatim synthesis from Page 7) -->
+            <!-- Nutshell Narrative Caption -->
             <div class="mt-6 p-5 rounded-2xl bg-slate-900/90 border border-slate-800 text-sm text-slate-300 leading-relaxed">
                 <strong class="text-white">Nutshell Takeaway:</strong> Peso depreciation is significantly associated with rising national CPI (<span class="font-mono text-pink-400">ρ = 0.572, p &lt; 0.001</span>), while regional CPI growth shows no significant differences across Luzon, Visayas, and Mindanao (<span class="font-mono text-amber-300">p = 0.7408</span>). Food CPI exhibits a delayed pass-through effect, peaking around <strong class="text-teal-300">2–3 months after depreciation</strong>, alongside persistent price increases even during peso appreciation. Overall, exchange rate shocks create nationwide inflationary pressure, with food prices responding gradually and remaining <strong class="text-white">sticky downward</strong> — prices go up relatively easily, but they do not come down as easily when the peso recovers.
             </div>
@@ -1720,7 +1719,7 @@
         Chart.defaults.plugins.tooltip.padding = 10;
 
         // ============================================================================
-        // 1. INITIALIZE ALL CHARTS MATCHING THE ATTACHED PDF EXACTLY
+        // 1. INITIALIZE ALL CHARTS MATCHING THE EMPIRICAL STUDY
         // ============================================================================
         function initPortfolioCharts() {
             // ------------------------------------------------------------------------
@@ -2189,7 +2188,7 @@
             });
 
             // ------------------------------------------------------------------------
-            // NUTSHELL PLOT (PAGE 7 OF PDF): UNIFIED OVERLAPPING GRAPH
+            // NUTSHELL PLOT: UNIFIED OVERLAPPING GRAPH (5 SERIES + ANNOTATIONS)
             // ------------------------------------------------------------------------
             const nutshellTimeline = [
                 '2022-01','2022-04','2022-07','2022-10',
@@ -2504,9 +2503,6 @@
 
         function updateSimulator() {
             const fx = parseFloat(fxSlider.value);
-            // Regression Equation from Page 5 of PDF:
-            // Predicted Food CPI = -36.1964 + 2.9340 * Exchange Rate
-            // Note: Page 5 Plot B shows OLS: CPI = -36.20 + 2.93 FX (so at FX=58.5, -36.1964 + 2.934*58.5 = 135.44)
             const predicted = (-36.1964 + 2.9340 * fx).toFixed(2);
             simCurrentFXLabel.textContent = `Selected: ₱${fx.toFixed(2)} / USD`;
             simPredictedCPI.textContent = predicted;
@@ -2514,21 +2510,32 @@
         fxSlider.addEventListener('input', updateSimulator);
 
         // ============================================================================
-        // COPY DATASET LINK HELPER
+        // 4. COPY DATASET LINK HELPER (iFrame-safe fallback)
         // ============================================================================
         function copyDatasetLink(btn) {
             const url = 'https://docs.google.com/spreadsheets/d/1i99Bemko9PFc5m37haZ770oq_fM5gHvKhL9qPdGplds/edit?gid=1086687753#gid=1086687753';
-            navigator.clipboard.writeText(url).then(() => {
+            const textArea = document.createElement('textarea');
+            textArea.value = url;
+            textArea.style.position = 'fixed';
+            textArea.style.opacity = '0';
+            document.body.appendChild(textArea);
+            textArea.focus();
+            textArea.select();
+            try {
+                document.execCommand('copy');
                 const originalHTML = btn.innerHTML;
                 btn.innerHTML = '<i class="fa-solid fa-check text-emerald-400"></i><span class="text-emerald-300">Link Copied!</span>';
                 setTimeout(() => {
                     btn.innerHTML = originalHTML;
                 }, 2000);
-            });
+            } catch (err) {
+                console.error('Copy failed', err);
+            }
+            document.body.removeChild(textArea);
         }
 
         // ============================================================================
-        // 5. MOBILE MENU & SCROLLSPY ACTIVE LINKS
+        // 5. MOBILE MENU & INITIALIZATION
         // ============================================================================
         document.getElementById('mobileMenuBtn').addEventListener('click', () => {
             document.getElementById('mobileMenu').classList.toggle('hidden');
@@ -2539,7 +2546,6 @@
             });
         });
 
-        window.addEventListener('onload', () => {});
         window.onload = function () {
             initPortfolioCharts();
             updateSimulator();
